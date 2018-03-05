@@ -19,3 +19,38 @@ Technically it's done like this:
 5. Assign the issue to yourself. There is a link in top right.
 
 To figure out *which issue to take*, talk to your teammates and the project advisor. This is not to ask for permission: the main idea is not to step on someone else's toes.
+
+## Code!
+
+When writing code, don't do it on a master branch, because you won't be able to submit it this way. If you are unfamiliar with `git` I would suggest you create one branch for yourself and use it for the duration of the entire CodeU project. To do this, from the directory where you've checkout out the code, run:
+
+```
+git checkout -b YOUR_BRANCH_NAME
+```
+
+The branch name has to be unique within the project, so don't pick simple generic names like "feature" or "stuff".
+
+If you are familiar with `git`, feel free to experiment with branches.
+
+You can push your locally submitted changes any time by running `git push`. The first time you do this, it will probably ask you to link your branch to upstream branch (you'll see a very helpful message).
+
+Once your code is good enough to be seen by others, you are ready for the next step.
+
+## Send Pull Request
+
+Before sending a pull request, you need to merge your own branch with `master`, to avoid conflicts.
+
+With your branch checked out, do this:
+
+```
+git pull
+git merge master
+```
+
+Resolve all conflicts (if any) and **test your code again** before you create Pull Request!
+
+Once merged, push your branch again (`git push`).
+
+The rest is done in the github UI. Go to our [repository root](https://github.com/maksymko/CodeU-Spring-2018) and click `New pull request`.
+
+Choose `master` as `base`, and your branch as `compare`. Click `Create Pull Request`. Now your code is ready to be reviewed.
