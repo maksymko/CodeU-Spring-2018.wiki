@@ -8,4 +8,4 @@ Our project name is "Team Twenty Nine".
 
 If you ever need to specify Project ID in your code, the ID is `team-twenty-nine`.
 
-The website for our project is 'http://team-twenty-nine.appspot.com/'.
+The website for our project is http://team-twenty-nine.appspot.com/.
